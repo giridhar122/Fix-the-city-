@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fix the City</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div class="container hero-container">
+        <h1 class="highlight-title">Fix the City</h1>
+        <p class="subtitle">Report urban grievances and track their progress instantly.</p>
+        <div id="locationSection" class="form-group" style="max-width: 400px; margin: 0 auto 30px auto;">
+            <label for="userLocation" style="text-align: center; font-size: 1.2rem;">Select your District to view & add
+                complaints</label>
+            <select id="userLocation"
+                style="margin-bottom: 10px; width: 100%; padding: 15px; border-radius: 12px; border: 1px solid var(--border-color); background: rgba(0, 0, 0, 0.2); color: #fff; font-size: 1rem;">
+                <option value="" disabled selected>Select Tamil Nadu District</option>
+                <option value="Ariyalur">Ariyalur</option>
+                <option value="Chengalpattu">Chengalpattu</option>
+                <option value="Chennai">Chennai</option>
+                <option value="Coimbatore">Coimbatore</option>
+                <option value="Cuddalore">Cuddalore</option>
+                <option value="Dharmapuri">Dharmapuri</option>
+                <option value="Dindigul">Dindigul</option>
+                <option value="Erode">Erode</option>
+                <option value="Kallakurichi">Kallakurichi</option>
+                <option value="Kanchipuram">Kanchipuram</option>
+                <option value="Kanyakumari">Kanyakumari</option>
+                <option value="Karur">Karur</option>
+                <option value="Krishnagiri">Krishnagiri</option>
+                <option value="Madurai">Madurai</option>
+                <option value="Mayiladuthurai">Mayiladuthurai</option>
+                <option value="Nagapattinam">Nagapattinam</option>
+                <option value="Namakkal">Namakkal</option>
+                <option value="Nilgiris">Nilgiris</option>
+                <option value="Perambalur">Perambalur</option>
+                <option value="Pudukkottai">Pudukkottai</option>
+                <option value="Ramanathapuram">Ramanathapuram</option>
+                <option value="Ranipet">Ranipet</option>
+                <option value="Salem">Salem</option>
+                <option value="Sivaganga">Sivaganga</option>
+                <option value="Tenkasi">Tenkasi</option>
+                <option value="Thanjavur">Thanjavur</option>
+                <option value="Theni">Theni</option>
+                <option value="Thoothukudi">Thoothukudi</option>
+                <option value="Tiruchirappalli">Tiruchirappalli</option>
+                <option value="Tirunelveli">Tirunelveli</option>
+                <option value="Tirupathur">Tirupathur</option>
+                <option value="Tiruppur">Tiruppur</option>
+                <option value="Tiruvallur">Tiruvallur</option>
+                <option value="Tiruvannamalai">Tiruvannamalai</option>
+                <option value="Tiruvarur">Tiruvarur</option>
+                <option value="Vellore">Vellore</option>
+                <option value="Viluppuram">Viluppuram</option>
+                <option value="Virudhunagar">Virudhunagar</option>
+            </select>
+            <button class="btn secondary-btn" id="saveLocationBtn" style="width: 100%; margin-top: 10px;">Set
+                Location</button>
+        </div>
+        <div class="button-group hidden" id="actionButtons">
+            <p style="width: 100%; text-align: center; color: var(--success-color); margin-bottom: 15px;">Location set
+                to: <strong id="displayUserLoc"></strong> (<a href="#" id="changeLocBtn"
+                    style="color: var(--warning-color);">change</a>)</p>
+            <a href="add.html" class="btn primary-btn">Add Complain</a>
+            <a href="track.html" class="btn secondary-btn">Track Complain</a>
+        </div>
+    </div>
+    <script src="app.js"></script>
+</body>
+
+</html>

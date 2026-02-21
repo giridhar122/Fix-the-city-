@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Track Complaints - Fix the City</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div class="container form-container glass-panel">
+        <a href="index.html" class="back-link">&larr; Back to Home</a>
+        <h2>All Complaints</h2>
+
+        <div id="complaintsList" class="complaints-grid">
+            <p>Loading complaints...</p>
+        </div>
+
+        <!-- Edit Modal -->
+        <div id="editModal" class="hidden glass-panel modal"
+            style="position: fixed; top: 10%; left: 50%; transform: translateX(-50%); width: 90%; max-width: 600px; z-index: 1000;">
+            <h3>Edit Complaint</h3>
+            <form id="updateForm">
+                <input type="hidden" id="editId">
+                <div class="form-group">
+                    <label for="editReason">Reason / Description</label>
+                    <textarea id="editReason" rows="4" required></textarea>
+                </div>
+                <div class="form-group">
+                    <label for="editSuggestion">Suggestion</label>
+                    <textarea id="editSuggestion" rows="3"></textarea>
+                </div>
+                <div class="button-group">
+                    <button type="submit" class="btn primary-btn" id="updateBtn">Save Changes</button>
+                    <button type="button" class="btn secondary-btn" id="closeModalBtn">Cancel</button>
+                </div>
+                <p id="updateSuccess" class="success-msg hidden">Complaint updated successfully!</p>
+            </form>
+        </div>
+
+        <!-- Modal Overlay -->
+        <div id="modalOverlay" class="hidden"
+            style="position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.7); z-index: 999;">
+        </div>
+
+    </div>
+
+    <script src="app.js"></script>
+</body>
+
+</html>

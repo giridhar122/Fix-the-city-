@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add Complaint - Fix the City</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div class="container form-container glass-panel">
+        <a href="index.html" class="back-link">&larr; Back to Home</a>
+        <h2>Add a Complaint</h2>
+        <form id="complaintForm" enctype="multipart/form-data">
+            <div class="form-group">
+                <label for="place_name">Place Name *</label>
+                <input type="text" id="place_name" name="place_name" required>
+            </div>
+
+            <div class="form-group">
+                <label for="district_name">District Name *</label>
+                <input type="text" id="district_name" name="district_name" required>
+            </div>
+
+            <div class="form-group">
+                <label for="pincode">Pincode *</label>
+                <input type="text" id="pincode" name="pincode" required>
+            </div>
+
+            <div class="form-group">
+                <label for="area">Area / Street Name *</label>
+                <input type="text" id="area" name="area" required>
+            </div>
+
+            <div class="form-group">
+                <label for="reason">Reason / Description *</label>
+                <textarea id="reason" name="reason" rows="4" required></textarea>
+            </div>
+
+            <div class="form-group file-group">
+                <label for="photo" class="file-label">Upload Picture (Optional)</label>
+                <input type="file" id="photo" name="photo" accept="image/*">
+            </div>
+
+            <div class="form-group">
+                <label for="suggestion">Suggestion (Optional)</label>
+                <textarea id="suggestion" name="suggestion" rows="3"></textarea>
+            </div>
+
+            <button type="submit" class="btn primary-btn submit-btn" id="submitBtn">Submit Complaint</button>
+        </form>
+
+        <div id="resultModal" class="hidden glass-panel modal">
+            <h3>Complaint Submitted Successfully!</h3>
+            <p>Your complaint has been logged and can be viewed on the tracking page.</p>
+            <br>
+            <a href="track.html" class="btn primary-btn">View Complaints</a>
+            <a href="index.html" class="btn secondary-btn">Return Home</a>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+
+</html>
